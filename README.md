@@ -1,6 +1,7 @@
 # Accordance
 
-Tooling for moving an Accordance Desktop setup between Windows PCs.
+Tooling for moving an Accordance Desktop setup between Windows PCs. One script:
+`Migrate-Accordance.ps1`, documented below.
 
 ## Migrate-Accordance.ps1
 
